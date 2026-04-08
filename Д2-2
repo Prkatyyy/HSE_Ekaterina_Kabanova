@@ -1,0 +1,19 @@
+participants = []
+
+for i in range(1, 4):
+    print(f"\n👤 Участник {i}:")
+    name = input("  Наименование: ")
+    status = input("  Статус: ")
+    inn = input("  ИНН: ")
+    
+
+    participant = {
+        "name": name,
+        "status": status,
+        "inn": inn
+    }
+    participants.append(participant)
+
+
+print("\n Готовая структура данных:")
+print(participants)
